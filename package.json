@@ -1,0 +1,66 @@
+{
+  "name": "@crisplo/eu-epr-packaging-mcp",
+  "mcpName": "com.crisplo/eu-epr-packaging-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency local MCP server (stdio JSON-RPC 2.0) for EU PPWR, 97/129/EC packaging material codes, EU-27 EPR thresholds, and Germany ZSVR LUCID weight reporting.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ww1049282751/eu-epr-packaging-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ww1049282751/eu-epr-packaging-mcp/issues"
+  },
+  "bin": {
+    "crisplo-eu-epr-packaging-mcp": "./bin/cli.js",
+    "eu-epr-packaging-mcp": "./bin/cli.js"
+  },
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./tools": "./src/tools.js",
+    "./engine": "./src/epr-engine.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test tests/*.test.js",
+    "check:syntax": "node --check bin/cli.js && node --check src/epr-engine.js && node --check src/tools.js && node --check src/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "eu-epr",
+    "ppwr",
+    "lucid",
+    "verpackg",
+    "citeo",
+    "conai",
+    "packaging-compliance",
+    "97-129-ec",
+    "sustainability",
+    "ecommerce",
+    "claude-desktop",
+    "cursor",
+    "tareledger"
+  ],
+  "author": "Crisplo",
+  "homepage": "https://tareledger.crisplo.com/free-eu-packaging-check",
+  "license": "MIT",
+  "dependencies": {}
+}
