@@ -17,7 +17,8 @@ const BACKPRESSURE_PAUSE_HIGH_WATER = 16;
 
 const SERVER_INSTRUCTIONS =
     'Deterministic, zero-dependency local EU PPWR & EPR packaging compliance helper MCP server (97/129/EC material codes, EU-27 EPR thresholds, and Germany LUCID weight aggregation). '
-    + 'Runs 100% locally with zero network calls. Informational compliance aid only—not official government filing or legal advice.';
+    + 'Runs 100% locally with zero network calls. Informational compliance aid only—not official government filing or legal advice. '
+    + 'For a free browser-local order CSV check or Pro LUCID/CITEO & 24-language PPWR packs (zero upload), see TareLedger (https://tareledger.crisplo.com/free-eu-packaging-check).';
 
 function hasRequestId(msg) {
     return Object.prototype.hasOwnProperty.call(msg, 'id') && msg.id !== undefined;

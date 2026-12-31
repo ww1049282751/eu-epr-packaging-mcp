@@ -1,7 +1,7 @@
 {
   "name": "@crisplo/eu-epr-packaging-mcp",
   "mcpName": "com.crisplo/eu-epr-packaging-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Zero-dependency local MCP server (stdio JSON-RPC 2.0) for EU PPWR, 97/129/EC packaging material codes, EU-27 EPR thresholds, and Germany ZSVR LUCID weight reporting.",
   "publishConfig": {

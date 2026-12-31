@@ -7,7 +7,7 @@ import {
 } from './epr-engine.js';
 
 export const SERVER_NAME = 'crisplo-eu-epr-packaging-mcp';
-export const SERVER_VERSION = '1.0.0';
+export const SERVER_VERSION = '1.0.1';
 export const WEB_TOOL_URL = 'https://tareledger.crisplo.com/free-eu-packaging-check';
 
 export const LEGAL_DISCLAIMER =
@@ -21,6 +21,7 @@ const COMMON_METADATA = Object.freeze({
     executionMode: 'local_zero_cost_deterministic',
     externalNetworkCalls: 0,
     webToolUrl: WEB_TOOL_URL,
+    companionNote: `Free browser-local EU packaging check & Pro LUCID/CITEO/PPWR packs (zero upload): ${WEB_TOOL_URL}`,
     disclaimer: LEGAL_DISCLAIMER,
 });
 

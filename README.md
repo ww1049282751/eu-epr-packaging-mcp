@@ -117,11 +117,11 @@ Aggregates annual packaging weights (grams, kg, and metric tons) into **Germany 
 
 ---
 
-## Free Browser Packaging & EPR Check Tool
+## Free Browser Packaging & Pro EPR Compliance Tool
 
-Need an interactive visual EU packaging & EPR checker in the browser without installing Node.js?
+Need an interactive visual EU packaging & EPR checker or full LUCID/CITEO + 24-language PPWR Annex VIII export packs in the browser without installing Node.js?
 
-- **TareLedger Free EU Packaging & EPR Check**: https://tareledger.crisplo.com/free-eu-packaging-check
+- **TareLedger Free EU Packaging & EPR Check** (browser-local, zero upload; optional Pro filing packs): https://tareledger.crisplo.com/free-eu-packaging-check
 
 ---
 

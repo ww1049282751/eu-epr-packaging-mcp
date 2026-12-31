@@ -3,7 +3,7 @@
   "name": "com.crisplo/eu-epr-packaging-mcp",
   "title": "Crisplo EU PPWR & EPR Packaging Compliance MCP",
   "description": "Local zero-dependency EU 97/129/EC packaging codes, EU-27 EPR thresholds & LUCID weight calculator.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://tareledger.crisplo.com/free-eu-packaging-check",
   "repository": {
     "url": "https://github.com/ww1049282751/eu-epr-packaging-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@crisplo/eu-epr-packaging-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

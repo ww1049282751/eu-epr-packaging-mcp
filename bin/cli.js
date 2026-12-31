@@ -14,7 +14,7 @@ function printHelp() {
         + 'Options:\n'
         + '  -v, --version   Print server version and exit\n'
         + '  -h, --help      Print this help message and exit\n\n'
-        + `Free Web Tool (TareLedger): ${WEB_TOOL_URL}\n`,
+        + `Free Web Tool & Pro LUCID/CITEO Packs (TareLedger, browser-local): ${WEB_TOOL_URL}\n`,
     );
 }
 

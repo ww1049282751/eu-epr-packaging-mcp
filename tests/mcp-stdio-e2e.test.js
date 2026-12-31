@@ -75,6 +75,7 @@ test('eu-epr-packaging-mcp E2E: initialize, tools/list, material lookup, EU-27 t
         const allData = JSON.parse(allRes.result.content[0].text);
         assert.ok(allData.matchCount >= 18);
         assert.equal(allData.metadata.webToolUrl, 'https://tareledger.crisplo.com/free-eu-packaging-check');
+        assert.match(allData.metadata.companionNote, /free-eu-packaging-check/);
 
         const codeRes = await client.request({
             jsonrpc: '2.0',
@@ -181,5 +182,5 @@ test('eu-epr-packaging-mcp protocol hardening: oversized frame recovery & --vers
         proc.stdout.on('data', (d) => { s += d.toString('utf8'); });
         proc.once('exit', (code) => (code === 0 ? resolve(s.trim()) : reject(new Error(`exit ${code}`))));
     });
-    assert.equal(ver, '1.0.0');
+    assert.equal(ver, '1.0.1');
 });
